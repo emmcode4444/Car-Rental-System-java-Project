@@ -1,4 +1,31 @@
+
+# Java compiled files
 *.class
-out/
+
+# IntelliJ IDEA files
 .idea/
+*.iml
+
+# Build and output directories
+out/
+target/
+build/
+
+# VS Code settings
 .vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+
+# Generated rental receipts
+Rental_Receipt_*.txt
+
+# Environment and private configuration
+.env
+.env.*
